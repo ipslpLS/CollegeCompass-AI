@@ -1,9 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // Keep `next dev` output separate from `next build` output so their generated
-  // route validators cannot write to the same file at the same time.
-  distDir: process.env.NODE_ENV === "production" ? ".next-build" : ".next-artifacts",
+  // Keep development artifacts separate locally. Production builds use Next's
+  // default `.next` directory, which is the directory Vercel deploys.
+  ...(process.env.NODE_ENV === "development" ? { distDir: ".next-artifacts" } : {}),
   typedRoutes: true,
 };
 
