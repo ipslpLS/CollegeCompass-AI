@@ -1,0 +1,2 @@
+import { AIWorkspace } from "@/components/features";
+export default function AskPage() { return <AIWorkspace action="question" eyebrow="Ask AI" title="Ask a grounded follow-up" description="Choose a collection and the student data sections the answer may use. Answers are saved as scoped results and label unsupported claims as inferences." promptPlaceholder="Which applications should I prioritize this week?" defaultPrompt="Which colleges in this collection still need English proficiency proof, and what should I do next?" />; }

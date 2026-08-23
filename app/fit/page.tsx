@@ -1,0 +1,2 @@
+import { AIWorkspace } from "@/components/features";
+export default function FitPage() { return <AIWorkspace action="fit" eyebrow="Fit" title="Compare fit without false precision" description="Fit is planning guidance, not an admission prediction. The analysis separates academics, program, finances, location, requirements, and timeline risk." promptPlaceholder="Which schools look risky because of missing requirements or deadlines?" defaultPrompt="Compare fit across this collection. Explain uncertainty, missing profile information, and deadline risk." />; }

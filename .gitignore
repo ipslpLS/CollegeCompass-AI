@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.next-build/
+.next-artifacts/
+.env*
+!.env.example
+coverage/
+.vercel/
+.turbo/
+*.tsbuildinfo
+.DS_Store
+*.pem
+*.key
